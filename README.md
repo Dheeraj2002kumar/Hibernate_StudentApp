@@ -65,29 +65,29 @@ This section shows the application running and performing CRUD operations.
 
 ### 1. Main Menu
 
-![Main Menu](img.png)
+![Main Menu](Imgs/img.png)
 
 ### 2. Add Student
 
-![Add Student](img_1.png)
+![Add Student](Imgs/img_1.png)
 
 ### 3. View Students
 
-![View Students](img_2.png)
+![View Students](Imgs/img_2.png)
 
 ### 4. Update Student
 
-![Update Student](img_3.png)
-![View Students](img_4.png)
+![Update Student](Imgs/img_3.png)
+![View Students](Imgs/img_4.png)
 
 ### 5. Delete Student
 
-![Delete Student](img_5.png)
-![View Students](img_6.png)
+![Delete Student](Imgs/img_5.png)
+![View Students](Imgs/img_6.png)
 
 ### 6. Postgres Student Entry
 
-![postgresql database entry](img_7.png)
+![postgresql database entry](Imgs/img_7.png)
 
 ## How to Run
 
